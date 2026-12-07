@@ -53,18 +53,6 @@ On macOS/Linux, use `cp .env.example .env`.
 
 Open the local URL printed by Vite, usually `http://localhost:5173`.
 
-## 4. Push to GitHub
-From the FinTrack project root:
-```bash
-git init
-git add .
-git commit -m "Build FinTrack personal finance app"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/fintrack.git
-git push -u origin main
-```
-
-Do not commit `.env` files. They are ignored by Git.
 
 ## API routes
 | Method | Route | Purpose |
